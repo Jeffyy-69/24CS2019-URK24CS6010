@@ -48,3 +48,19 @@ To understand and implement Git version control operations by creating a GitHub 
 
 Git version control operations were successfully performed using Git and GitHub.
 
+
+
+
+
+\## Feature Update
+
+
+
+\- Created a feature-update branch.
+
+\- Modified the README.md file.
+
+\- Practiced Git branching and version control.
+
+\- Prepared the branch for merging through a GitHub pull request.
+
