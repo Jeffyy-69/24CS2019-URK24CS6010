@@ -48,3 +48,21 @@ To understand and implement Git version control operations by creating a GitHub 
 
 Git version control operations were successfully performed using Git and GitHub.
 
+
+
+
+
+\## Feature Update
+
+
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update
+
+
+
+Purpose: To demonstrate Git branching.
+
