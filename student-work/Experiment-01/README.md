@@ -56,11 +56,13 @@ Git version control operations were successfully performed using Git and GitHub.
 
 
 
-\- Created a feature-update branch.
+This content was added using a separate Git branch.
 
-\- Modified the README.md file.
 
-\- Practiced Git branching and version control.
 
-\- Prepared the branch for merging through a GitHub pull request.
+Branch Name: feature-update
+
+
+
+Purpose: To demonstrate Git branching.
 
